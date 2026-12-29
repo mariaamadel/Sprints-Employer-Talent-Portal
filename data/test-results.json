@@ -1,0 +1,184 @@
+{
+  "ranAt": "2026-12-29T21:28:37.095Z",
+  "database": "MongoDB (mongodb-memory-server, wiredTiger)",
+  "seed": {
+    "ranAt": "2026-12-29T21:28:36.175Z",
+    "csvPath": "data/legacy_learners_data.csv",
+    "csvBytes": 3171,
+    "rowsInFile": 30,
+    "accepted": 30,
+    "rejected": 0,
+    "issues": [],
+    "learnersUpserted": 30,
+    "learnersUpdated": 0,
+    "projectsUpserted": 30,
+    "projectsUpdated": 0,
+    "documentsInCollection": 30,
+    "durationMs": 49,
+    "derivedProjects": 30
+  },
+  "totals": {
+    "cases": 30,
+    "passed": 30,
+    "failed": 0
+  },
+  "latency": {
+    "requests": 300,
+    "meanMs": 1.74,
+    "p50Ms": 1.3,
+    "p95Ms": 3.64,
+    "maxMs": 6.89
+  },
+  "cases": [
+    {
+      "name": "seed loads the legacy CSV",
+      "passed": true,
+      "detail": "30 accepted, 0 rejected, 30 rows"
+    },
+    {
+      "name": "health check returns ok",
+      "passed": true,
+      "detail": "200 in 23.2ms"
+    },
+    {
+      "name": "unfiltered search returns the whole cohort",
+      "passed": true,
+      "detail": "30 learners, 7.11ms"
+    },
+    {
+      "name": "skill filter returns only learners holding every skill",
+      "passed": true,
+      "detail": "3 matches"
+    },
+    {
+      "name": "any mode widens the skill match",
+      "passed": true,
+      "detail": "7 matches in any mode"
+    },
+    {
+      "name": "track filter is exact",
+      "passed": true,
+      "detail": "6 in the track"
+    },
+    {
+      "name": "minimum grader score filter holds",
+      "passed": true,
+      "detail": "12 at or above 90"
+    },
+    {
+      "name": "availability filter holds",
+      "passed": true,
+      "detail": "12 actively interviewing"
+    },
+    {
+      "name": "keyword search finds a named learner",
+      "passed": true,
+      "detail": "1 results"
+    },
+    {
+      "name": "pagination slices the result set",
+      "passed": true,
+      "detail": "page 2 of 6"
+    },
+    {
+      "name": "single profile returns the learner and its projects",
+      "passed": true,
+      "detail": "1 project record"
+    },
+    {
+      "name": "unknown learner returns 404 with a message",
+      "passed": true,
+      "detail": "No learner with id LRN-9999"
+    },
+    {
+      "name": "status update writes the new stage and appends history",
+      "passed": true,
+      "detail": "status now shortlisted"
+    },
+    {
+      "name": "status history is persisted on the profile",
+      "passed": true,
+      "detail": "1 history entries"
+    },
+    {
+      "name": "invalid status is rejected with field details",
+      "passed": true,
+      "detail": "must be one of new, shortlisted, interviewing, offer, placed, passed"
+    },
+    {
+      "name": "non JSON content type is rejected",
+      "passed": true,
+      "detail": "Request body must be sent as application/json"
+    },
+    {
+      "name": "status update on an unknown learner returns 404",
+      "passed": true,
+      "detail": "No learner with id LRN-9999"
+    },
+    {
+      "name": "interview request is created and moves the learner to interviewing",
+      "passed": true,
+      "detail": "REQ-EEBAAA55"
+    },
+    {
+      "name": "missing required field is reported by field name",
+      "passed": true,
+      "detail": "[{\"field\":\"role\",\"problem\":\"is required\"}]"
+    },
+    {
+      "name": "malformed JSON is a 400, not a crash",
+      "passed": true,
+      "detail": "Unexpected end of JSON input"
+    },
+    {
+      "name": "interview request for an unknown learner returns 404",
+      "passed": true,
+      "detail": "No learner with id LRN-9999"
+    },
+    {
+      "name": "employer profile returns settings and requests",
+      "passed": true,
+      "detail": "1 requests on file"
+    },
+    {
+      "name": "employer settings update is stored",
+      "passed": true,
+      "detail": "minimum score now 85"
+    },
+    {
+      "name": "unknown settings field is rejected",
+      "passed": true,
+      "detail": "[{\"field\":\"minimumScore\",\"problem\":\"is not an accepted field\"}]"
+    },
+    {
+      "name": "stats endpoint reports the seeded totals",
+      "passed": true,
+      "detail": "30 learners, 30 projects, 1 requests"
+    },
+    {
+      "name": "unknown API route returns JSON 404",
+      "passed": true,
+      "detail": "No route matches GET /api/does-not-exist"
+    },
+    {
+      "name": "deep link falls back to the single page application",
+      "passed": true,
+      "detail": "text/html; charset=UTF-8"
+    },
+    {
+      "name": "CORS preflight allows the development client origin",
+      "passed": true,
+      "detail": "status 204"
+    },
+    {
+      "name": "CORS blocks an origin that is not listed",
+      "passed": true,
+      "detail": "Origin http://evil.example is not allowed by CORS"
+    },
+    {
+      "name": "p95 query latency is inside the 300ms budget",
+      "passed": true,
+      "detail": "p50 1.3ms, p95 3.64ms, max 6.89ms over 300 requests"
+    }
+  ]
+}

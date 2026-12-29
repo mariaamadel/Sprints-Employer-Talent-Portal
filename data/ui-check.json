@@ -1,0 +1,39 @@
+{
+  "ranAt": "2026-12-29T21:28:35.155Z",
+  "browser": "Chrome/159.0.8154.58",
+  "seed": {
+    "accepted": 30,
+    "rowsInFile": 30
+  },
+  "steps": [
+    {
+      "step": "dashboard initial load",
+      "apiRequests": 2,
+      "apiRequestsAfterThreeSecondsIdle": 2,
+      "cards": 12
+    },
+    {
+      "step": "filtered search for React and Node.js",
+      "apiRequestsForTheSearch": 1,
+      "cards": 3,
+      "firstCard": "Ahmed Youssef"
+    },
+    {
+      "step": "learner profile view",
+      "url": "http://127.0.0.1:42419/learners/LRN-1001",
+      "apiRequests": 1,
+      "stableWhileIdle": true
+    },
+    {
+      "step": "status update",
+      "message": "Status saved as Shortlisted."
+    },
+    {
+      "step": "employer settings save",
+      "message": "Settings saved."
+    }
+  ],
+  "consoleErrors": [],
+  "totalApiRequests": 7,
+  "noRepeatedPolling": true
+}

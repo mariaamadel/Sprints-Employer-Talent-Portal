@@ -1,0 +1,163 @@
+{
+  "ranAt": "2026-12-29T21:21:52.072Z",
+  "fixture": "data/legacy_learners_malformed_fixture.csv",
+  "rowsInFile": 10,
+  "accepted": 7,
+  "rejected": 3,
+  "notesRecorded": 7,
+  "acceptedRows": [
+    {
+      "learnerId": "LRN-2001",
+      "fullName": "Test Complete Row",
+      "track": "Backend Development",
+      "completion": 90,
+      "score": 88,
+      "skills": [
+        "Node.js",
+        "Express"
+      ],
+      "availability": "open_to_offers",
+      "issues": []
+    },
+    {
+      "learnerId": "LRN-2002",
+      "fullName": "Missing Track Row",
+      "track": "Unassigned",
+      "completion": 85,
+      "score": 80.5,
+      "skills": [
+        "Java",
+        "Spring Boot"
+      ],
+      "availability": "actively_interviewing",
+      "issues": [
+        "primary_track missing, defaulted to Unassigned"
+      ]
+    },
+    {
+      "learnerId": "LRN-2003",
+      "fullName": "Bad Score Row",
+      "track": "Frontend Development",
+      "completion": 0,
+      "score": 0,
+      "skills": [
+        "React",
+        "CSS"
+      ],
+      "availability": "open_to_offers",
+      "issues": [
+        "sprint_completion_rate missing or not numeric, defaulted to 0",
+        "ai_grader_score missing or not numeric, defaulted to 0"
+      ]
+    },
+    {
+      "learnerId": "LRN-2004",
+      "fullName": "Out Of Range Row",
+      "track": "Data Science & AI",
+      "completion": 100,
+      "score": 100,
+      "skills": [
+        "Python",
+        "SQL"
+      ],
+      "availability": "employed",
+      "issues": [
+        "sprint_completion_rate outside 0 to 100, clamped",
+        "ai_grader_score outside 0 to 100, clamped"
+      ]
+    },
+    {
+      "learnerId": "LRN-2005",
+      "fullName": "No Skills Row",
+      "track": "Mobile Development",
+      "completion": 100,
+      "score": 90,
+      "skills": [],
+      "availability": "actively_interviewing",
+      "issues": [
+        "top_skills missing, stored as an empty skill list"
+      ]
+    },
+    {
+      "learnerId": "LRN-2006",
+      "fullName": "Unknown Availability Row",
+      "track": "DevOps Engineering",
+      "completion": 95,
+      "score": 86,
+      "skills": [
+        "Docker",
+        "Linux"
+      ],
+      "availability": "unknown",
+      "issues": [
+        "availability_status \"Immediately\" not recognised, set to unknown"
+      ]
+    },
+    {
+      "learnerId": "LRN-2009",
+      "fullName": "Quoted Comma Row",
+      "track": "Full-Stack Web Development",
+      "completion": 100,
+      "score": 92,
+      "skills": [
+        "React",
+        "Node.js",
+        "\"MongoDB Atlas\""
+      ],
+      "availability": "actively_interviewing",
+      "issues": []
+    }
+  ],
+  "rejectedRows": [
+    {
+      "row": 8,
+      "reason": "row has no learner_id, rejected"
+    },
+    {
+      "row": 9,
+      "reason": "row LRN-2008 has no full_name, rejected"
+    },
+    {
+      "row": 10,
+      "reason": "duplicate learner_id LRN-2001, row skipped"
+    }
+  ],
+  "notes": [
+    {
+      "row": 3,
+      "learnerId": "LRN-2002",
+      "issue": "primary_track missing, defaulted to Unassigned"
+    },
+    {
+      "row": 4,
+      "learnerId": "LRN-2003",
+      "issue": "sprint_completion_rate missing or not numeric, defaulted to 0"
+    },
+    {
+      "row": 4,
+      "learnerId": "LRN-2003",
+      "issue": "ai_grader_score missing or not numeric, defaulted to 0"
+    },
+    {
+      "row": 5,
+      "learnerId": "LRN-2004",
+      "issue": "sprint_completion_rate outside 0 to 100, clamped"
+    },
+    {
+      "row": 5,
+      "learnerId": "LRN-2004",
+      "issue": "ai_grader_score outside 0 to 100, clamped"
+    },
+    {
+      "row": 6,
+      "learnerId": "LRN-2005",
+      "issue": "top_skills missing, stored as an empty skill list"
+    },
+    {
+      "row": 7,
+      "learnerId": "LRN-2006",
+      "issue": "availability_status \"Immediately\" not recognised, set to unknown"
+    }
+  ],
+  "crashed": false
+}

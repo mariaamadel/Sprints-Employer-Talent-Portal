@@ -1,0 +1,10 @@
+node_modules/
+client/dist/
+.env
+data/seed-report.json
+*.log
+.DS_Store
+build/
+__pycache__/
+.venv/
+*.pyc

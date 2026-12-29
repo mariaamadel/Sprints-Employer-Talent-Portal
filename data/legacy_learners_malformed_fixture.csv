@@ -1,0 +1,11 @@
+learner_id,full_name,primary_track,sprint_completion_rate,ai_grader_score,top_skills,availability_status
+LRN-2001,Test Complete Row,Backend Development,90,88.0,"Node.js, Express",Open to Offers
+LRN-2002,Missing Track Row,,85,80.5,"Java, Spring Boot",Actively Interviewing
+LRN-2003,Bad Score Row,Frontend Development,not-a-number,N/A,"React, CSS",Open to Offers
+LRN-2004,Out Of Range Row,Data Science & AI,140,120,"Python, SQL",Employed
+LRN-2005,No Skills Row,Mobile Development,100,90.0,,Actively Interviewing
+LRN-2006,Unknown Availability Row,DevOps Engineering,95,86.0,"Docker, Linux",Immediately
+,No Identifier Row,Backend Development,80,75.0,"Node.js",Open to Offers
+LRN-2008,,Frontend Development,80,75.0,"Vue.js",Open to Offers
+LRN-2001,Duplicate Identifier Row,Backend Development,90,88.0,"Node.js",Open to Offers
+LRN-2009,Quoted Comma Row,Full-Stack Web Development,100,92.0,"React, Node.js, ""MongoDB Atlas""",Actively Interviewing
